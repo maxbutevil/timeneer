@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://lqf4h5uegogb"]
+
+[ext_resource type="Script" uid="uid://u7w8wyc4mhct" path="res://Scripts/Game.cs" id="1_rydfh"]
+[ext_resource type="PackedScene" uid="uid://cskdoddudwtlg" path="res://Scenes/Instances/card.tscn" id="2_58va1"]
+[ext_resource type="PackedScene" uid="uid://dmfexjma0t4v0" path="res://Scenes/Stages/battle.tscn" id="3_nlrsh"]
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rydfh")
+
+[node name="Card" parent="." instance=ExtResource("2_58va1")]
+visible = false
+layout_mode = 1
+
+[node name="Battle" parent="." instance=ExtResource("3_nlrsh")]
+layout_mode = 1
